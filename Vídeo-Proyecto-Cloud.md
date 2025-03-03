@@ -1,4 +1,6 @@
-## Vídeo Proyecto Cloud - Desarrollo y Despliegue de una aplicación en la Nube
+## Video Proyecto Desarrollo y Despliegue de una aplicación en la Nube
 
-https://youtube.com/watch?v=eMCg5MZNSas&feature=shared
+https://www.youtube.com/watch?v=eMCg5MZNSas
+
+
 
